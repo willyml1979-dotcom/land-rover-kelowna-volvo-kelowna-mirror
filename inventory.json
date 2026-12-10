@@ -1,7 +1,7 @@
 {
   "dealership": "Land Rover Kelowna Volvo Kelowna",
-  "generated_at": "2026-12-10T03:10:34",
-  "vehicle_count": 29,
+  "generated_at": "2026-12-10T03:29:23",
+  "vehicle_count": 23,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -32,7 +32,7 @@
       "make": "Defender",
       "model": "110 P400 X DYNAMIC SEin Kelowna",
       "condition": "new",
-      "price": 113465.0,
+      "price": 103465.0,
       "price_currency": "CAD"
     },
     {
@@ -42,7 +42,7 @@
       "make": "Defender",
       "model": "110 P400 X Dynamic SEin Kelowna",
       "condition": "new",
-      "price": 116510.0,
+      "price": 119510.0,
       "price_currency": "CAD"
     },
     {
@@ -52,7 +52,7 @@
       "make": "Defender",
       "model": "110 P400 Trophy Edition Matte Deep Sandglow Yellowin Kelowna",
       "condition": "new",
-      "price": 121120.0,
+      "price": 121210.0,
       "price_currency": "CAD"
     },
     {
@@ -86,26 +86,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Range Rover SE P460e SWBin Kelowna",
-      "url": "https://willyml1979-dotcom.github.io/land-rover-kelowna-volvo-kelowna-mirror/new/e5b558fbb72c.html",
-      "year": 2026,
-      "make": "Range",
-      "model": "Rover SE P460e SWBin Kelowna",
-      "condition": "new",
-      "price": 172680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Range Rover SE P460e SWBin Kelowna",
-      "url": "https://willyml1979-dotcom.github.io/land-rover-kelowna-volvo-kelowna-mirror/new/2d68ee62a6fc.html",
-      "year": 2026,
-      "make": "Range",
-      "model": "Rover SE P460e SWBin Kelowna",
-      "condition": "new",
-      "price": 170855.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Range Rover Sport P360 Sin Kelowna",
       "url": "https://willyml1979-dotcom.github.io/land-rover-kelowna-volvo-kelowna-mirror/new/05bb38a80dee.html",
       "year": 2026,
@@ -113,16 +93,6 @@
       "model": "Rover Sport P360 Sin Kelowna",
       "condition": "new",
       "price": 113250.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Range Rover Sport P530 DYNAMIC SEin Kelowna",
-      "url": "https://willyml1979-dotcom.github.io/land-rover-kelowna-volvo-kelowna-mirror/new/c3187fd5d23e.html",
-      "year": 2026,
-      "make": "Range",
-      "model": "Rover Sport P530 DYNAMIC SEin Kelowna",
-      "condition": "new",
-      "price": 155655.0,
       "price_currency": "CAD"
     },
     {
@@ -136,33 +106,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Range Rover Sport P360 Sin Kelowna",
-      "url": "https://willyml1979-dotcom.github.io/land-rover-kelowna-volvo-kelowna-mirror/new/74926a837120.html",
-      "year": 2026,
-      "make": "Range",
-      "model": "Rover Sport P360 Sin Kelowna",
-      "condition": "new",
-      "price": 110305.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Range Rover Sport P400 DYNAMIC SEin Kelowna",
       "url": "https://willyml1979-dotcom.github.io/land-rover-kelowna-volvo-kelowna-mirror/new/bfebb843499f.html",
       "year": 2026,
       "make": "Range",
       "model": "Rover Sport P400 DYNAMIC SEin Kelowna",
       "condition": "new",
-      "price": 130150.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Range Rover Sport P400 DYNAMIC SEin Kelowna",
-      "url": "https://willyml1979-dotcom.github.io/land-rover-kelowna-volvo-kelowna-mirror/new/51291f68158f.html",
-      "year": 2026,
-      "make": "Range",
-      "model": "Rover Sport P400 DYNAMIC SEin Kelowna",
-      "condition": "new",
-      "price": 121950.0,
+      "price": 123995.0,
       "price_currency": "CAD"
     },
     {
@@ -253,16 +203,6 @@
       "model": "Rover Velar P400 AUTOBIOGRAPHYin Kelowna",
       "condition": "new",
       "price": 99705.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2027 Range Rover SE P400 SWBin Kelowna",
-      "url": "https://willyml1979-dotcom.github.io/land-rover-kelowna-volvo-kelowna-mirror/new/722581845142.html",
-      "year": 2027,
-      "make": "Range",
-      "model": "Rover SE P400 SWBin Kelowna",
-      "condition": "new",
-      "price": 153665.0,
       "price_currency": "CAD"
     },
     {
